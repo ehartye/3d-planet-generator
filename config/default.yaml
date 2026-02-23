@@ -1,0 +1,26 @@
+generation:
+  planets_dir: "./planets"
+  max_retries: 2
+  clip_threshold_approve: 0.75
+  clip_threshold_review: 0.60
+  palette_compliance_min: 0.85
+
+backends:
+  local:
+    comfyui_url: "http://localhost:8188"
+    blender_path: "blender"
+    trellis_model: "microsoft/TRELLIS.2-4B"
+  cloud:
+    tripo_api_url: "https://api.tripo3d.ai/v2"
+    replicate_api_url: "https://api.replicate.com/v1"
+    bfl_api_url: "https://api.bfl.ai/v1"
+    claude_model: "claude-sonnet-4-6"
+
+routing:
+  textures: "local"
+  flora_simple: "local"
+  flora_complex: "cloud"
+  fauna: "cloud"
+  minerals: "cloud"
+  structures: "cloud"
+  fallback: "local"
