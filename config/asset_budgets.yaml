@@ -1,0 +1,41 @@
+poly_budgets:
+  flora_simple:
+    lod0: 2000
+    lod1: 1000
+  flora_complex:
+    lod0: 8000
+    lod1: 4000
+    lod2: 2000
+  fauna:
+    lod0: 20000
+    lod1: 10000
+    lod2: 5000
+  mineral:
+    lod0: 2000
+    lod1: 1000
+  mineral_hero:
+    lod0: 5000
+    lod1: 2500
+  structure:
+    lod0: 15000
+    lod1: 7500
+    lod2: 3750
+  scatter:
+    lod0: 500
+    lod1: 250
+
+texture_budgets:
+  flora: 1024
+  fauna: 2048
+  mineral: 1024
+  structure: 2048
+  scatter: 512
+  terrain_tile: 2048
+
+bounding_boxes:
+  flora_simple: [2, 2, 4]
+  flora_complex: [4, 4, 12]
+  fauna: [4, 4, 4]
+  mineral: [3, 3, 3]
+  structure: [8, 8, 6]
+  scatter: [1, 1, 1]
